@@ -1,0 +1,30 @@
+Console.WriteLine("--- LISTA DE COMPRAS ---");
+Console.WriteLine("Digite os itens (ou 'sair' para finalizar):");
+
+List<string> lista = new List<string>();
+string item = "";
+
+while (item != "sair")
+{
+    Console.Write("Item: ");
+
+     item = (Console.ReadLine() ?? "").ToLower();
+
+    if (item != "sair")
+    {
+        if (item != "")
+        {
+            lista.Add(item);
+        }
+    }
+}
+
+Console.WriteLine("\nITENS NA LISTA:");
+
+for (int i = 0; i < lista.Count; i = i + 1)
+{
+    Console.WriteLine("- " + lista[i]);
+}
+
+Console.WriteLine("\nFim do programa.");
+
